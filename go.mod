@@ -2,7 +2,7 @@ module github.com/maxbrunsfeld/counterfeiter/v6
 
 require (
 	github.com/google/go-cmp v0.7.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.46.0
 	github.com/sclevine/spec v1.4.0
 	golang.org/x/text v0.45.0
 	golang.org/x/tools v0.54.0
@@ -15,4 +15,4 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 )
 
-go 1.26.0
+go 1.26.7
